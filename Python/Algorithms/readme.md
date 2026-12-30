@@ -1,4 +1,4 @@
-# Some algorithms and techniques used in bioinformatics
+# Some algorithms and techniques used in bioinformatics.
 ## Diego F. Loaiza Buitrago, 2027/2028
 ### (for academic research)
 
